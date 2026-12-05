@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bier" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd24d"/>
+      <stop offset="1" stop-color="#f29d00"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#212529"/>
+  <!-- Glas -->
+  <path d="M146 170H366L340 412Q337 434 315 434H197Q175 434 172 412Z" fill="url(#bier)"/>
+  <!-- Bläschen -->
+  <g fill="#fff" opacity=".5">
+    <circle cx="232" cy="300" r="9"/>
+    <circle cx="282" cy="352" r="7"/>
+    <circle cx="302" cy="262" r="6"/>
+    <circle cx="252" cy="392" r="6"/>
+  </g>
+  <!-- Glanz -->
+  <path d="M184 222L198 396" stroke="#fff" stroke-opacity=".35" stroke-width="16" stroke-linecap="round"/>
+  <!-- Schaumkrone -->
+  <g fill="#fff">
+    <circle cx="182" cy="160" r="44"/>
+    <circle cx="248" cy="134" r="56"/>
+    <circle cx="318" cy="152" r="48"/>
+    <rect x="138" y="150" width="236" height="48" rx="24"/>
+  </g>
+</svg>
