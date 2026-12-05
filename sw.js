@@ -6,7 +6,8 @@ const CACHE = "preisliste";
 // Die Icons der Getränke direkt aus preise.js holen, damit sie auch offline da sind.
 importScripts("preise.js");
 const ICONS = KATEGORIEN.flatMap(k => k.getraenke.map(g => g[2])).filter(Boolean).map(i => "icons/" + i + ".svg");
-const DATEIEN = ["./", "index.html", "preise.js", "manifest.json", "icon.svg", ...new Set(ICONS)];
+const DATEIEN = ["./", "index.html", "preise.js", "manifest.json", "icon.svg",
+  "icons/recycle.svg", "icons/delete.svg", "icons/trash.svg", ...new Set(ICONS)];
 
 self.addEventListener("install", e => {
   // einzeln speichern, damit ein vertippter Icon-Name nicht alles blockiert
